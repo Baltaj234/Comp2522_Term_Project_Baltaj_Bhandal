@@ -1,0 +1,42 @@
+Game Results: 
+Correct on first attempt: 0
+Correct on second attempt: 0
+Incorrect answers: 10
+Total score so far: 0
+The current date and time: 2025-03-30T14:04:36.963652700-------------------------
+Game Results: 
+Correct on first attempt: 0
+Correct on second attempt: 1
+Incorrect answers: 9
+Total score so far: 1
+The current date and time: 2025-03-30T14:05:19.709494700-------------------------
+Game Results: 
+Correct on first attempt: 0
+Correct on second attempt: 1
+Incorrect answers: 9
+Total score so far: 1
+The current date and time: 2025-03-30T14:05:59.049476800-------------------------
+Game Results: 
+Correct on first attempt: 0
+Correct on second attempt: 0
+Incorrect answers: 10
+Total score so far: 0
+The current date and time: 2025-03-30T14:07:52.569721300-------------------------
+Game Results: 
+Correct on first attempt: 0
+Correct on second attempt: 0
+Incorrect answers: 10
+Total score so far: 0
+The current date and time: 2025-03-30T16:04:40.061290-------------------------
+Game Results: 
+Correct on first attempt: 1
+Correct on second attempt: 0
+Incorrect answers: 9
+Total score so far: 1
+The current date and time: 2025-03-30T22:23:36.760670200-------------------------
+Game Results: 
+Correct on first attempt: 0
+Correct on second attempt: 0
+Incorrect answers: 10
+Total score so far: 0
+The current date and time: 2025-04-03T11:24:50.589930500-------------------------
